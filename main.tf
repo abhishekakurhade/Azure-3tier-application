@@ -1,15 +1,3 @@
-############################################################
-# AKS (Azure) - equivalent of your AWS EKS main.tf
-#
-# AWS                         ->  Azure
-# aws_iam_role (cluster)      ->  azurerm_user_assigned_identity + role assignment
-# aws_iam_role (node)         ->  kubelet identity (created automatically by AKS)
-# data.aws_vpc / subnets      ->  data.azurerm_virtual_network / data.azurerm_subnet
-# aws_eks_cluster             ->  azurerm_kubernetes_cluster
-# aws_eks_node_group          ->  default_node_pool (inside the cluster resource)
-#
-# Before running:  az login
-############################################################
 
 terraform {
   required_version = ">= 1.5.0"
@@ -81,7 +69,7 @@ variable "private_cluster_enabled" {
 variable "node_vm_size" {
   description = "Check quota in Central India first: az vm list-usage -l centralindia -o table"
   type        = string
-  default     = "Standard_D2s_v3"
+  default     = "Standard_B2s_v2"
 }
 
 variable "node_min_count" {
