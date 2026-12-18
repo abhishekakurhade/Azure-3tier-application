@@ -79,12 +79,12 @@ variable "node_min_count" {
 
 variable "node_desired_count" {
   type    = number
-  default = 2
+  default = 1
 }
 
 variable "node_max_count" {
   type    = number
-  default = 3
+  default = 1
 }
 
 variable "node_os_disk_size_gb" {
