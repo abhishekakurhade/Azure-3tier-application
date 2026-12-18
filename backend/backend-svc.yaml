@@ -3,9 +3,10 @@ kind: Service
 metadata:
   name: backend-svc
 spec:
-  type: LoadBalancer
+  type: ClusterIP
   selector:
     app: backend
   ports:
    - port: 8080
      targetPort: 8080
+     
