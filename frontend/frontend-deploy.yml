@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: abhishekakurhade/3tier-frontend:IMAGE_TAG
+          image: abhishekakurhade/azure-3tier-frontend:IMAGE_TAG
           ports:
             - containerPort: 80
